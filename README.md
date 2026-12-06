@@ -6,6 +6,14 @@ Agendamento para barbearias, com dois apps e um servidor:
 - **CortaAqui Casa**: gerente e profissional (agenda, balcão, clientes, preços, caixa).
 - **Servidor**: Spring Boot + Postgres, multi-barbearia.
 
+## Apresentação
+
+A apresentação da faculdade, com as telas do aplicativo, está em [docs/apresentacao](docs/apresentacao/README.md).
+
+O PDF: [CortaAqui-apresentacao.pdf](docs/apresentacao/CortaAqui-apresentacao.pdf).
+
+O aplicativo do cliente: [CortaAqui-cliente.apk](https://github.com/Mouretz/app-barber-java/releases/download/cortaaqui-apk-33/CortaAqui-cliente.apk).
+
 ## Estrutura
 
 | Pasta | O que tem |
@@ -16,6 +24,7 @@ Agendamento para barbearias, com dois apps e um servidor:
 | `server/` | Spring Boot 3.4 / Java 21 / Flyway / Postgres 17. |
 | `docs/` | Documentos do time (ex.: plano de testes da QA). |
 | `docs/versoes/CHANGELOG.md` | Notas de versão: o que mudou em cada APK. |
+| `docs/apresentacao/` | Apresentação da faculdade, com as telas do app. |
 
 ## App
 
