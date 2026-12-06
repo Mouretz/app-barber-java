@@ -1,1 +1,0 @@
-![tela](telas/teste.svg)
